@@ -1,0 +1,389 @@
+/**
+ * @name Scarlet Portrait
+ * @author You
+ * @authorId 0
+ * @version 1.0
+ * @description Elegant anime theme featuring a custom portrait, crimson-gold palette, and stylized typography
+ */
+
+:root {
+  --cs-bg: url("https://i.imgur.com/7fAGySf.png");
+  --cs-icon: url("https://i.imgur.com/biwzFQl.png");
+  --cs-text: #fff4e8;
+  --cs-text-muted: #ecd9cf;
+  --cs-pink: #d8403f;
+  --cs-orange: #f2b94a;
+  --cs-sun: #ffd98a;
+  --cs-panel: rgba(92, 50, 50, 0.1);
+  --cs-panel-dark: rgba(60, 32, 36, 0.2);
+  --cs-gradient-accent: linear-gradient(135deg, #d8403f, #f2b94a);
+  --cs-glow: 0 0 14px rgba(216, 64, 63, 0.5);
+}
+
+/* ================== ФОН ================== */
+html, body {
+  background: #1d2240 var(--cs-bg) center 30% / cover no-repeat fixed !important;
+}
+#app-mount {
+  background: transparent !important;
+}
+[class*="appMount"], [class*="app__"], [class*="bg__"], [class*="appAsidePanelWrapper"],
+[class*="notAppAsidePanel"], [class*="layers__"], [class*="layer__"]:not([class*="baseLayer"]) {
+  background: transparent !important;
+}
+
+/* ================== ПЕРЕМЕННЫЕ DISCORD ================== */
+.theme-dark, .theme-darker, .theme-light, .theme-midnight {
+  --background-base-lowest: var(--cs-panel-dark);
+  --background-base-lower: var(--cs-panel-dark);
+  --background-base-low: var(--cs-panel);
+  --background-surface-high: rgba(84, 46, 48, 0.70);
+  --background-surface-higher: rgba(92, 50, 52, 0.80);
+  --background-surface-highest: rgba(100, 56, 58, 0.88);
+  --chat-background-default: rgba(72, 40, 42, 0.45);
+  --chat-input-background: rgba(46, 24, 28, 0.72);
+  --bg-overlay-1: var(--cs-panel-dark);
+  --bg-overlay-2: var(--cs-panel);
+  --bg-overlay-3: var(--cs-panel);
+  --bg-overlay-4: var(--cs-panel-dark);
+  --bg-overlay-5: var(--cs-panel-dark);
+  --bg-overlay-6: var(--cs-panel);
+  --bg-overlay-chat: rgba(72, 40, 42, 0.45);
+  --bg-overlay-app-frame: transparent;
+  --bg-base-primary: var(--cs-panel);
+  --bg-base-secondary: var(--cs-panel);
+  --bg-base-tertiary: var(--cs-panel-dark);
+  --bg-surface-overlay: rgba(52, 28, 32, 0.97);
+  --bg-surface-raised: rgba(84, 46, 48, 0.85);
+  --background-primary: rgba(72, 40, 42, 0.45);
+  --background-secondary: var(--cs-panel);
+  --background-secondary-alt: var(--cs-panel-dark);
+  --background-tertiary: var(--cs-panel-dark);
+  --background-floating: rgba(52, 28, 32, 0.97);
+  --background-accent: #5a3238;
+  --background-modifier-hover: rgba(216, 64, 63, 0.16);
+  --background-modifier-active: rgba(216, 64, 63, 0.26);
+  --background-modifier-selected: rgba(242, 185, 74, 0.2);
+  --background-modifier-accent: rgba(207, 202, 219, 0.15);
+  --channeltextarea-background: rgba(46, 24, 28, 0.72);
+  --header-primary: #ffffff;
+  --header-secondary: var(--cs-text-muted);
+  --text-normal: var(--cs-text);
+  --text-default: var(--cs-text);
+  --text-muted: var(--cs-text-muted);
+  --text-link: #ffb35c;
+  --interactive-normal: #f3e6dc;
+  --interactive-hover: #ffffff;
+  --interactive-active: var(--cs-sun);
+  --interactive-muted: #ead6cc;
+  --channels-default: #f6e6dc;
+  --brand-experiment: #d8403f;
+  --brand-experiment-560: #e5524f;
+  --brand-experiment-600: #f2b94a;
+  --brand-500: #d8403f;
+  --brand-360: #ffb35c;
+  --scrollbar-thin-thumb: #f2b48c;
+  --scrollbar-thin-track: rgba(14, 17, 36, 0.25);
+  --scrollbar-auto-thumb: #f2b48c;
+  --scrollbar-auto-track: rgba(14, 17, 36, 0.25);
+}
+
+/* ================== ПАНЕЛИ И КАНАЛЫ ================== */
+[class*="title_"][class*="container_"], section[class*="title_"] {
+  background: rgba(66, 36, 38, 0.62) !important;
+  border-bottom: 1px solid rgba(242, 185, 74, 0.25) !important;
+  box-shadow: 0 1px 12px rgba(216, 64, 63, 0.2) !important;
+}
+[class*="sidebar_"] *, [class*="chatContent_"] [class*="markup_"], [class*="members_"] *, [class*="title_"] {
+  text-shadow: 0 1px 3px rgba(24, 8, 12, 0.95);
+}
+[class*="sidebar_"] [class*="name_"], [class*="sidebar_"] [class*="channelName_"],
+[class*="sidebar_"] [class*="headerText_"], [class*="sidebar_"] [class*="clickable_"] {
+  text-shadow: 0 1px 4px rgba(24, 8, 12, 1), 0 0 10px rgba(24, 8, 12, 0.85);
+}
+[class*="modeSelected_"] {
+  background: linear-gradient(90deg, rgba(216, 64, 63, 0.38), rgba(242, 185, 74, 0.12)) !important;
+  border-radius: 6px;
+}
+[class*="modeUnread_"] [class*="name_"] { color: var(--cs-sun) !important; }
+
+/* ================== СООБЩЕНИЯ И ВВОД ================== */
+[class*="messageListItem_"]:hover { background: rgba(216, 64, 63, 0.08) !important; }
+[class*="mentioned_"] {
+  background: rgba(242, 185, 74, 0.12) !important;
+  border-left: 3px solid var(--cs-orange) !important;
+}
+[class*="channelTextArea_"] {
+  border: 1px solid rgba(216, 64, 63, 0.4);
+  border-radius: 12px;
+  box-shadow: 0 0 18px rgba(216, 64, 63, 0.35);
+  transition: box-shadow 0.25s ease, border-color 0.25s ease;
+}
+[class*="channelTextArea_"]:focus-within {
+  border-color: var(--cs-orange);
+  box-shadow: 0 0 20px rgba(242, 185, 74, 0.4);
+}
+
+/* ================== КНОПКИ ================== */
+[class*="lookFilled_"][class*="colorBrand_"] {
+  background: var(--cs-gradient-accent) !important;
+  color: #fff !important;
+  border: none !important;
+}
+[class*="lookFilled_"][class*="colorBrand_"]:hover {
+  filter: brightness(1.12);
+  box-shadow: var(--cs-glow);
+}
+
+/* ================== МЕНЮ / МОДАЛКИ / ТУЛТИПЫ ================== */
+[class*="menu_"], [class*="contextMenu_"], [class*="popout_"], [class*="modal_"] {
+  background: rgba(52, 28, 32, 0.97) !important;
+  border: 1px solid rgba(216, 64, 63, 0.35) !important;
+  backdrop-filter: blur(14px);
+}
+[class*="item_"][class*="focused"] {
+  background: var(--cs-gradient-accent) !important;
+  color: #fff !important;
+}
+[class*="tooltip_"] {
+  background: #34191f !important;
+  border: 1px solid rgba(242, 185, 74, 0.4);
+}
+::selection { background: rgba(242, 185, 74, 0.45); color: #fff; }
+
+/* ================== СКРОЛЛБАРЫ ================== */
+@property --cs-flow {
+  syntax: "<percentage>";
+  inherits: true;
+  initial-value: 0%;
+}
+[class*="scroller"], [class*="thin_"], [class*="auto_"] {
+  animation: cs-flow 4s steps(48) infinite;
+  animation-play-state: paused;
+}
+[class*="scroller"]:hover, [class*="thin_"]:hover, [class*="auto_"]:hover {
+  animation-play-state: running;
+}
+@keyframes cs-flow { to { --cs-flow: 100%; } }
+@media (prefers-reduced-motion: reduce) {
+  [class*="scroller"], [class*="thin_"], [class*="auto_"] { animation: none; }
+}
+::-webkit-scrollbar, [class*="scroller"]::-webkit-scrollbar, [class*="thin_"]::-webkit-scrollbar, [class*="auto_"]::-webkit-scrollbar {
+  width: 14px !important;
+  height: 14px !important;
+}
+::-webkit-scrollbar-track, [class*="scroller"]::-webkit-scrollbar-track, [class*="thin_"]::-webkit-scrollbar-track, [class*="auto_"]::-webkit-scrollbar-track {
+  background: transparent !important;
+  border: none !important;
+}
+::-webkit-scrollbar-thumb, [class*="scroller"]::-webkit-scrollbar-thumb, [class*="thin_"]::-webkit-scrollbar-thumb, [class*="auto_"]::-webkit-scrollbar-thumb {
+  background-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.6) 30%, rgba(255, 255, 255, 0) 60%),
+    linear-gradient(180deg, #f8d9a0 0%, #f2b48c 33%, #d9574f 66%, #f8d9a0 100%),
+    radial-gradient(ellipse at center, rgba(255, 190, 140, 0.6) 0%, rgba(255, 170, 130, 0.28) 45%, rgba(255, 170, 130, 0) 72%) !important;
+  background-size: 100% 100%, 100% 50%, 100% 100% !important;
+  background-position: 0 0, 0 var(--cs-flow), 0 0 !important;
+  background-repeat: no-repeat, repeat-y, no-repeat !important;
+  background-clip: padding-box, padding-box, border-box !important;
+  background-color: transparent !important;
+  border: 5px solid transparent !important;
+  border-radius: 12px !important;
+}
+::-webkit-scrollbar-thumb:hover, [class*="scroller"]::-webkit-scrollbar-thumb:hover, [class*="thin_"]::-webkit-scrollbar-thumb:hover, [class*="auto_"]::-webkit-scrollbar-thumb:hover {
+  background-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.85) 30%, rgba(255, 255, 255, 0) 60%),
+    linear-gradient(180deg, #fff0c8 0%, #ffc79a 33%, #e8665d 66%, #fff0c8 100%),
+    radial-gradient(ellipse at center, rgba(255, 210, 160, 0.9) 0%, rgba(255, 180, 140, 0.45) 45%, rgba(255, 180, 140, 0) 75%) !important;
+}
+
+/* ================== ИКОНКА DISCORD И ПАНЕЛЬ СЕРВЕРОВ ================== */
+[data-list-item-id="guildsnav___home"] [class*="childWrapper"] svg { display: none !important; }
+[data-list-item-id="guildsnav___home"] [class*="childWrapper"] {
+  background-color: transparent !important;
+  background-image: var(--cs-icon) !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  transition: box-shadow 0.2s ease, border-radius 0.2s ease !important;
+}
+[data-list-item-id="guildsnav___home"] [class*="childWrapper"]:hover,
+[data-list-item-id="guildsnav___home"] [class*="selected"] [class*="childWrapper"] {
+  box-shadow: 0 0 12px rgba(242, 185, 74, 0.65), 0 0 4px rgba(216, 64, 63, 0.7) !important;
+}
+nav[aria-label*="ерверы"], nav[aria-label*="ervers"], [class*="guilds_"] {
+  background: linear-gradient(180deg, rgba(60, 32, 36, 0.35) 0%, rgba(40, 22, 28, 0.55) 100%) !important;
+  box-shadow: inset -1px 0 0 rgba(242, 185, 74, 0.28), 2px 0 14px rgba(216, 64, 63, 0.18);
+}
+[data-list-item-id^="guildsnav___"] [class*="childWrapper"] {
+  transition: box-shadow 0.2s ease, border-radius 0.2s ease, background-color 0.2s ease;
+}
+[data-list-item-id^="guildsnav___"]:not([data-list-item-id="guildsnav___home"]) [class*="childWrapper"]:hover {
+  box-shadow: 0 0 12px rgba(242, 185, 74, 0.6), 0 0 4px rgba(216, 64, 63, 0.7);
+}
+[data-list-item-id^="guildsnav___"]:not([data-list-item-id="guildsnav___home"]) [class*="selected_"] [class*="childWrapper"] {
+  box-shadow: 0 0 0 2px rgba(242, 185, 74, 0.85), 0 0 14px rgba(216, 64, 63, 0.6);
+}
+[class*="pill_"] span {
+  background: linear-gradient(180deg, #ffd98a, #d8403f) !important;
+  box-shadow: 0 0 8px rgba(242, 185, 74, 0.6);
+}
+[class*="guildSeparator_"] {
+  background: linear-gradient(90deg, transparent, #f2b94a, transparent) !important;
+  height: 2px;
+}
+[data-list-item-id="guildsnav___create-join-button"] [class*="childWrapper"]:hover,
+[data-list-item-id="guildsnav___guild-discover-button"] [class*="childWrapper"]:hover {
+  background: var(--cs-gradient-accent) !important;
+  color: #fff !important;
+  box-shadow: var(--cs-glow);
+}
+
+/* ================== ПЕРЕЛИВ КАНАЛОВ ================== */
+:is(
+  [data-list-item-id^="channels___"], [data-list-item-id^="private-channels"],
+  [class*="peopleListItem_"], [data-list-item-id^="channels___skill-trees"],
+  li:has([id^="upcoming-events"]), li:has([id^="skill-trees"]), #channels li:has([id^="upcoming-events"]),
+  [class*="sidebar_"] [data-list-item-id]:not([data-list-item-id^="channels___"]):not([data-list-item-id^="private-channels"]):not([data-list-item-id^="guildsnav"]),
+  [class*="sidebar_"] li:not(:has([data-list-item-id])), [class*="sidebar_"] [role="listitem"]:not(:has([data-list-item-id]))
+):hover,
+:is([data-list-item-id^="channels___"], [data-list-item-id^="private-channels"], [data-list-item-id^="channels___skill-trees"]):has([class*="selected" i]),
+li:has([id^="upcoming-events"]):has([class*="selected" i]), li:has([id^="skill-trees"]):has([class*="selected" i]) {
+  position: relative;
+  isolation: isolate;
+}
+:is(
+  [data-list-item-id^="channels___"], [data-list-item-id^="private-channels"],
+  [class*="peopleListItem_"], [data-list-item-id^="channels___skill-trees"],
+  li:has([id^="upcoming-events"]), li:has([id^="skill-trees"]), #channels li:has([id^="upcoming-events"]),
+  [class*="sidebar_"] [data-list-item-id]:not([data-list-item-id^="channels___"]):not([data-list-item-id^="private-channels"]):not([data-list-item-id^="guildsnav"]),
+  [class*="sidebar_"] li:not(:has([data-list-item-id])), [class*="sidebar_"] [role="listitem"]:not(:has([data-list-item-id]))
+):hover::before,
+:is([data-list-item-id^="channels___"], [data-list-item-id^="private-channels"], [data-list-item-id^="channels___skill-trees"]):has([class*="selected" i])::before,
+li:has([id^="upcoming-events"]):has([class*="selected" i])::before, li:has([id^="skill-trees"]):has([class*="selected" i])::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: 8px;
+  background-image:
+    linear-gradient(105deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.34) 50%, rgba(255, 255, 255, 0) 100%),
+    linear-gradient(90deg, rgba(216, 64, 63, 0.45) 0%, rgba(242, 185, 74, 0.38) 25%, rgba(255, 217, 138, 0.42) 50%, rgba(242, 185, 74, 0.38) 75%, rgba(216, 64, 63, 0.45) 100%);
+  background-size: 35% 100%, 200% 100%;
+  background-repeat: no-repeat, repeat-x;
+  background-position: -60% 0, 0% 50%;
+  box-shadow: inset 3px 0 0 var(--cs-orange), 0 0 10px rgba(242, 185, 74, 0.25);
+  animation: cs-shimmer 3s linear infinite;
+}
+@keyframes cs-shimmer {
+  from { background-position: -60% 0, 0% 50%; }
+  to   { background-position: 160% 0, 200% 50%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-list-item-id]::before, [class*="sidebar_"] li::before, [class*="peopleListItem_"]::before { animation: none !important; }
+}
+
+/* ================== ПАНЕЛЬ ДРУЗЕЙ ================== */
+[class*="searchBar_"], [class*="searchBar"] {
+  background: rgba(52, 28, 32, 0.72) !important;
+  border: 1px solid rgba(216, 64, 63, 0.35) !important;
+  border-radius: 10px !important;
+  box-shadow: 0 0 12px rgba(216, 64, 63, 0.18);
+}
+[class*="searchBar_"]:focus-within, [class*="searchBar"]:focus-within {
+  border-color: var(--cs-orange) !important;
+  box-shadow: 0 0 16px rgba(242, 185, 74, 0.35);
+}
+[class*="tabBar_"] [class*="item_"], [class*="peopleColumn_"] [class*="item_"], [class*="tabBar"] [class*="item"] {
+  color: var(--cs-text-muted) !important;
+  border-radius: 8px !important;
+  transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+[class*="tabBar_"] [class*="item_"]:hover, [class*="peopleColumn_"] [class*="item_"]:hover, [class*="tabBar"] [class*="item"]:hover {
+  background: rgba(216, 64, 63, 0.18) !important;
+  color: #fff !important;
+}
+[class*="tabBar_"] [class*="item_"][class*="selected"], [class*="tabBar_"] [class*="item_"][aria-selected="true"],
+[class*="peopleColumn_"] [class*="item_"][class*="selected"], [class*="tabBar"] [class*="item"][class*="selected"] {
+  background: linear-gradient(90deg, rgba(216, 64, 63, 0.45), rgba(242, 185, 74, 0.2)) !important;
+  color: #fff !important;
+  box-shadow: inset 3px 0 0 var(--cs-orange);
+}
+[class*="addFriend_"], button[class*="colorBrand_"][class*="lookFilled_"]:has([class*="addFriend"]),
+div[class*="peopleColumn"] button[class*="colorBrand_"], button[aria-label*="Добавить"], button[aria-label*="Add Friend"] {
+  background: var(--cs-gradient-accent) !important;
+  color: #fff !important;
+  border: none !important;
+  border-radius: 10px !important;
+  box-shadow: 0 0 14px rgba(216, 64, 63, 0.4);
+  transition: filter 0.2s ease, box-shadow 0.2s ease;
+}
+[class*="addFriend_"]:hover, button[class*="colorBrand_"][class*="lookFilled_"]:has([class*="addFriend"]):hover,
+div[class*="peopleColumn"] button[class*="colorBrand_"]:hover, button[aria-label*="Добавить"]:hover, button[aria-label*="Add Friend"]:hover {
+  filter: brightness(1.12);
+  box-shadow: var(--cs-glow);
+}
+[class*="peopleColumn"] [class*="button_"][class*="colorBrand"], [class*="peopleList"] [class*="button_"][class*="colorBrand"] {
+  background: var(--cs-gradient-accent) !important;
+  color: #fff !important;
+}
+
+/* ================== МЕНЮ ПРОФИЛЯ (User Popout) ================== */
+[class*="menu_nlityF"] {
+  background: rgba(46, 24, 28, 0.95) !important;
+  border: 1px solid rgba(216, 64, 63, 0.4) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6), 0 0 15px rgba(216, 64, 63, 0.2) !important;
+  backdrop-filter: blur(14px) !important;
+}
+[class*="overlay_P1YEjQ"] {
+  background: transparent !important;
+  border-radius: 6px !important;
+  margin: 2px 8px !important;
+  border-left: 3px solid transparent !important;
+  transition: all 0.2s ease !important;
+}
+[class*="overlay_P1YEjQ"]:hover {
+  background: rgba(216, 64, 63, 0.12) !important;
+  border-left: 3px solid var(--cs-orange) !important;
+}
+[class*="overlay_P1YEjQ"]:hover svg, [class*="overlay_P1YEjQ"]:hover [class*="icon"] {
+  color: var(--cs-sun) !important;
+  fill: var(--cs-sun) !important;
+}
+[class*="overlay_P1YEjQ"]:hover [class*="label"], [class*="overlay_P1YEjQ"]:hover span {
+  color: #ffffff !important;
+}
+div[class*="container"]:has(button[class*="lookFilled"]):has(svg[class*="premium"]) {
+  background: linear-gradient(135deg, rgba(216, 64, 63, 0.2), rgba(242, 185, 74, 0.1)) !important;
+  border: 1px solid rgba(242, 185, 74, 0.3) !important;
+}
+div[class*="container"]:has(button[class*="lookFilled"]) button {
+  background: var(--cs-gradient-accent) !important;
+  color: #fff !important;
+  border: none !important;
+}
+
+/* ================== ШРИФТЫ ================== */
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@1,100;1,200;1,300;1,400;1,500;1,600&display=swap');
+
+* {
+  font-family: 'Josefin Sans', 'gg sans', sans-serif !important;
+  font-style: italic !important;
+  font-weight: 200 !important;
+  -webkit-font-smoothing: antialiased !important;
+}
+[class*="header_"], [class*="title_"], [class*="name_"], [class*="channelName_"] {
+  font-weight: 300 !important;
+}
+[class*="username_"], [class*="globalName_"], [class*="nickname_"],
+[class*="member_"] [class*="name_"], [class*="message_"] [class*="header_"] [class*="name_"] {
+  font-weight: 600 !important;
+  font-size: 1.05em !important;
+  letter-spacing: 0.5px !important;
+}
+code, pre, .inline, [class*="codeBlock"] {
+  font-family: 'Consolas', 'Courier New', monospace !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+}
