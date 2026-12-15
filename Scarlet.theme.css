@@ -20,7 +20,7 @@
   --cs-glow: 0 0 14px rgba(216, 64, 63, 0.5);
 }
 
-/* ================== ФОН ================== */
+/* ФОН */
 html, body {
   background: #1d2240 var(--cs-bg) center 30% / cover no-repeat fixed !important;
 }
@@ -32,7 +32,7 @@ html, body {
   background: transparent !important;
 }
 
-/* ================== ПЕРЕМЕННЫЕ DISCORD ================== */
+/* ПЕРЕМЕННЫЕ DISCORD */
 .theme-dark, .theme-darker, .theme-light, .theme-midnight {
   --background-base-lowest: var(--cs-panel-dark);
   --background-base-lower: var(--cs-panel-dark);
@@ -88,7 +88,7 @@ html, body {
   --scrollbar-auto-track: rgba(14, 17, 36, 0.25);
 }
 
-/* ================== ПАНЕЛИ И КАНАЛЫ ================== */
+/* ПАНЕЛИ И КАНАЛЫ */
 [class*="title_"][class*="container_"], section[class*="title_"] {
   background: rgba(66, 36, 38, 0.62) !important;
   border-bottom: 1px solid rgba(242, 185, 74, 0.25) !important;
@@ -107,7 +107,7 @@ html, body {
 }
 [class*="modeUnread_"] [class*="name_"] { color: var(--cs-sun) !important; }
 
-/* ================== СООБЩЕНИЯ И ВВОД ================== */
+/* СООБЩЕНИЯ И ВВОД */
 [class*="messageListItem_"]:hover { background: rgba(216, 64, 63, 0.08) !important; }
 [class*="mentioned_"] {
   background: rgba(242, 185, 74, 0.12) !important;
@@ -124,7 +124,7 @@ html, body {
   box-shadow: 0 0 20px rgba(242, 185, 74, 0.4);
 }
 
-/* ================== КНОПКИ ================== */
+/* КНОПКИ */
 [class*="lookFilled_"][class*="colorBrand_"] {
   background: var(--cs-gradient-accent) !important;
   color: #fff !important;
@@ -135,7 +135,7 @@ html, body {
   box-shadow: var(--cs-glow);
 }
 
-/* ================== МЕНЮ / МОДАЛКИ / ТУЛТИПЫ ================== */
+/* МЕНЮ / МОДАЛКИ / ТУЛТИПЫ */
 [class*="menu_"], [class*="contextMenu_"], [class*="popout_"], [class*="modal_"] {
   background: rgba(52, 28, 32, 0.97) !important;
   border: 1px solid rgba(216, 64, 63, 0.35) !important;
@@ -151,7 +151,7 @@ html, body {
 }
 ::selection { background: rgba(242, 185, 74, 0.45); color: #fff; }
 
-/* ================== СКРОЛЛБАРЫ ================== */
+/* СКРОЛЛБАРЫ */
 @property --cs-flow {
   syntax: "<percentage>";
   inherits: true;
@@ -196,7 +196,7 @@ html, body {
     radial-gradient(ellipse at center, rgba(255, 210, 160, 0.9) 0%, rgba(255, 180, 140, 0.45) 45%, rgba(255, 180, 140, 0) 75%) !important;
 }
 
-/* ================== ИКОНКА DISCORD И ПАНЕЛЬ СЕРВЕРОВ ================== */
+/* ИКОНКА DISCORD И ПАНЕЛЬ СЕРВЕРОВ */
 [data-list-item-id="guildsnav___home"] [class*="childWrapper"] svg { display: none !important; }
 [data-list-item-id="guildsnav___home"] [class*="childWrapper"] {
   background-color: transparent !important;
@@ -238,7 +238,7 @@ nav[aria-label*="ерверы"], nav[aria-label*="ervers"], [class*="guilds_"] {
   box-shadow: var(--cs-glow);
 }
 
-/* ================== ПЕРЕЛИВ КАНАЛОВ ================== */
+/* ПЕРЕЛИВ КАНАЛОВ */
 :is(
   [data-list-item-id^="channels___"], [data-list-item-id^="private-channels"],
   [class*="peopleListItem_"], [data-list-item-id^="channels___skill-trees"],
@@ -283,7 +283,7 @@ li:has([id^="upcoming-events"]):has([class*="selected" i])::before, li:has([id^=
   [data-list-item-id]::before, [class*="sidebar_"] li::before, [class*="peopleListItem_"]::before { animation: none !important; }
 }
 
-/* ================== ПАНЕЛЬ ДРУЗЕЙ ================== */
+/* ПАНЕЛЬ ДРУЗЕЙ */
 [class*="searchBar_"], [class*="searchBar"] {
   background: rgba(52, 28, 32, 0.72) !important;
   border: 1px solid rgba(216, 64, 63, 0.35) !important;
@@ -328,7 +328,7 @@ div[class*="peopleColumn"] button[class*="colorBrand_"]:hover, button[aria-label
   color: #fff !important;
 }
 
-/* ================== МЕНЮ ПРОФИЛЯ (User Popout) ================== */
+/* МЕНЮ ПРОФИЛЯ (User Popout) */
 [class*="menu_nlityF"] {
   background: rgba(46, 24, 28, 0.95) !important;
   border: 1px solid rgba(216, 64, 63, 0.4) !important;
@@ -364,7 +364,7 @@ div[class*="container"]:has(button[class*="lookFilled"]) button {
   border: none !important;
 }
 
-/* ================== ШРИФТЫ ================== */
+/* ШРИФТЫ */
 @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@1,100;1,200;1,300;1,400;1,500;1,600&display=swap');
 
 * {
